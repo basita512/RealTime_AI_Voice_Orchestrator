@@ -1,0 +1,133 @@
+# =============================================================================
+# RealtimeAIVoice — root .gitignore
+# Covers: Python backend + LiveKit agent + React/Vite frontend
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# Secrets & environment files (NEVER commit)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# ---------------------------------------------------------------------------
+# Python backend
+# ---------------------------------------------------------------------------
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# uv package manager
+.uv/
+# uv.lock is intentionally kept (pinned deps) — remove next line to ignore it
+# uv.lock
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+site/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# ---------------------------------------------------------------------------
+# Backend runtime data (generated, not source code)
+# ---------------------------------------------------------------------------
+
+# Uploaded documents  (can be re-uploaded by users)
+backend/uploads/
+uploads/
+
+# Auto-generated from ingestion — rebuilt on startup
+backend/doc_metadata.json
+doc_metadata.json
+
+# Qdrant local vector store data
+qdrant_data/
+qdrant_storage/
+
+# Downloaded ML model weights (sentence-transformers, torch, silero, etc.)
+.cache/
+models/
+backend/.cache/
+backend/models/
+silero_vad.jit
+
+# Logs
+*.log
+logs/
+
+# ---------------------------------------------------------------------------
+# Frontend (React + Vite + TypeScript)
+# ---------------------------------------------------------------------------
+
+# Dependencies
+Frontend/node_modules/
+node_modules/
+
+# Build output
+Frontend/dist/
+Frontend/build/
+dist/
+build/
+
+# Vite cache
+Frontend/.vite/
+.vite/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Vite env locals (keep .env.example, ignore real values)
+Frontend/.env.local
+Frontend/.env.development.local
+Frontend/.env.test.local
+Frontend/.env.production.local
+
+# ---------------------------------------------------------------------------
+# Editor / IDE
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+
+# ---------------------------------------------------------------------------
+# OS generated
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------------------
+# Miscellaneous
+# ---------------------------------------------------------------------------
+*.tmp
+*.temp
+*.orig
+.gemini/

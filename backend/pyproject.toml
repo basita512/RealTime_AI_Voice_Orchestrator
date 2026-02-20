@@ -1,0 +1,34 @@
+[project]
+name = "voice-ai-backend"
+version = "0.1.0"
+description = "Real-time Voice AI Agent with LiveKit, Groq, and RAG"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.9",
+    "livekit-agents>=0.8.0",
+    "livekit-plugins-groq>=0.1.2",
+    "livekit-plugins-silero>=0.6.0",
+    "livekit-plugins-openai>=0.8.0", # Keep for embeddings if needed, or use sentence-transformers
+    "qdrant-client[async]>=1.9.0",
+    "sentence-transformers>=2.7.0",
+    "scikit-learn>=1.4.0",
+    "spacy>=3.7.0",
+    "pymupdf>=1.24.0",
+    "python-docx>=1.1.0",
+    "aiofiles>=23.2.1",
+    "httpx>=0.27.0",
+    "structlog>=24.1.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "python-dotenv>=1.0.0",
+    "nltk>=3.9.2",
+    "livekit-plugins-deepgram>=1.4.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
