@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎙️ Realtime AI Voice Agent
+# 🎙️ Realtime AI Voice Orchestrator
 
 **A production-ready voice AI system combining LiveKit WebRTC, RAG retrieval, and multi-model inference — all in your browser.**
 
@@ -288,25 +288,6 @@ User speaks → Groq Whisper (STT) → on_user_turn_completed()
                                            │
                                POST /api/rag/push → Frontend polls → RAG panel updates
 ```
-
----
-
-## API Reference
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/api/livekit/token` | LiveKit JWT for room access |
-| `POST` | `/api/kb/upload` | Upload a PDF to the knowledge base |
-| `GET` | `/api/kb/list` | List all ingested documents |
-| `DELETE` | `/api/kb/{doc_id}` | Delete a document and its vectors |
-| `POST` | `/api/kb/cleanup` | Remove orphan Qdrant vectors |
-| `GET` | `/api/prompt` | Fetch current system prompt |
-| `POST` | `/api/prompt` | Update system prompt (live) |
-| `POST` | `/api/rag/push` | Agent pushes retrieval results |
-| `GET` | `/api/rag/latest` | Frontend polls for RAG events |
-| `GET` | `/health` | Health check |
-
----
 
 ## Environment Variables
 
