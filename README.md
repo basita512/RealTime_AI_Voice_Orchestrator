@@ -259,7 +259,7 @@ uv run uvicorn main:app --reload --port 8000
 
 ```bash
 cd backend
-uv run python agent.py dev
+uv run python agent.py start
 ```
 
 ### 5. Start the frontend
